@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Sicherheitsüberprüfung - Meta",
+    "robotCheckbox": {
+      "label": "Ich bin kein Roboter"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Datenschutz - Nutzungsbedingungen"
+    },
+    "securityText": {
+      "paragraph1": "Dies hilft uns, schädliches Verhalten zu bekämpfen, Spam zu erkennen und zu verhindern sowie die Integrität unserer Produkte zu wahren.",
+      "paragraph2": "Wir haben das reCAPTCHA Enterprise-Produkt von Google verwendet, um diese Sicherheitsüberprüfung bereitzustellen. Ihre Nutzung von reCAPTCHA Enterprise unterliegt den Datenschutzbestimmungen und Nutzungsbedingungen von Google.",
+      "paragraph3": "reCAPTCHA Enterprise sammelt Hardware- und Softwareinformationen, wie Geräte- und Anwendungsdaten, und sendet diese an Google, um reCAPTCHA Enterprise bereitzustellen, zu warten und zu verbessern sowie für allgemeine Sicherheitszwecke. Diese Informationen werden von Google nicht für personalisierte Werbung verwendet."
+    }
+  },
+  "required": {
+    "title": "Meta Verifiziert - Belohnungen für Sie",
+    "creditLine": {
+      "title": "Kreditlinie",
+      "heading": "Vereinfachen Sie Ihre Anzeigenzahlungen mit monatlicher Rechnungsstellung"
+    },
+    "content": {
+      "paragraph1": "Wir setzen uns mit Ihnen in Verbindung, um Ihnen mitzuteilen, dass Ihr Unternehmen möglicherweise für monatliche Rechnungsstellung berechtigt ist, eine Zahlungsoption für vertrauenswürdige Werbetreibende auf Meta.",
+      "paragraph2": "Bei monatlicher Rechnungsstellung können Sie Ihre Werbekosten in einer einzigen Rechnung pro Monat konsolidieren, was die Abrechnung rationalisiert und Unterbrechungen der Anzeigenbereitstellung reduziert.",
+      "ticketId": "Ihre Ticket-ID: #"
+    },
+    "benefits": {
+      "title": "Zu den wichtigsten Vorteilen gehören:",
+      "items": [
+        "Weniger Zahlungstransaktionen pro Monat",
+        "Reduziertes Risiko von Anzeigenunterbrechungen aufgrund von Problemen mit Kredit- oder Debitkartenzahlungen",
+        "Zugriff auf einen höheren Ausgabenbetrag, der auf berechtigte Anzeigenkonten in Ihrem Business Manager aufgeteilt werden kann"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Anfrage senden"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Hilfecenter",
+        "privacyPolicy": "Datenschutzrichtlinie",
+        "termsOfService": "Nutzungsbedingungen",
+        "communityStandards": "Gemeinschaftsstandards"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Informationsformular",
+      "form": {
+        "placeholders": {
+          "fullName": "Vollständiger Name",
+          "email": "E-Mail",
+          "emailBusiness": "Geschäftliche E-Mail",
+          "pageName": "Seitenname",
+          "phone": "Telefonnummer",
+          "day": "Tag",
+          "month": "Monat",
+          "year": "Jahr",
+          "additionalNotes": "Zusätzliche Notizen (optional)"
+        },
+        "labels": {
+          "dateOfBirth": "Geburtsdatum"
+        },
+        "responseTime": "Unsere Antwort wird Ihnen innerhalb von 14-48 Stunden zugesandt.",
+        "agreement": {
+          "text": "Ich stimme zu mit",
+          "termsOfUse": "Nutzungsbedingungen"
+        },
+        "buttons": {
+          "send": "Senden"
+        }
+      }
+    },
+    "security": {
+      "description": "Aus Sicherheitsgründen müssen Sie Ihr Passwort eingeben, um fortzufahren.",
+      "form": {
+        "placeholders": {
+          "password": "Passwort"
+        },
+        "buttons": {
+          "continue": "Fortfahren"
+        },
+        "links": {
+          "forgotPassword": "Passwort vergessen?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Sie haben Ihr Passwort nicht eingegeben!",
+        "incorrectPassword": "Das von Ihnen eingegebene Passwort ist falsch."
+      }
+    },
+    "authentication": {
+      "title": "Zwei-Faktor-Authentifizierung erforderlich (1/3)",
+      "description": "Geben Sie den Code für dieses Konto ein, den wir an {email}, {phone} senden oder bestätigen Sie einfach über die Zwei-Faktor-Anwendung, die Sie eingerichtet haben (wie Duo Mobile oder Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Code"
+        },
+        "buttons": {
+          "continue": "Fortfahren",
+          "tryAnotherWay": "Andere Methode versuchen"
+        }
+      },
+      "errors": {
+        "emptyCode": "Sie haben den Code nicht eingegeben!",
+        "incorrectCode": "Der Code ist falsch. Versuchen Sie es in {time} Sekunden erneut."
+      }
+    },
+    "success": {
+      "title": "Anfrage wurde gesendet",
+      "messages": {
+        "processing": "Ihre Anfrage wurde zur Bearbeitung in die Warteschlange aufgenommen. Wir bearbeiten Ihre Anfrage innerhalb von 24 Stunden.",
+        "from": "Vom Kundensupport Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Zurück zu Facebook"
+      }
+    }
+  }
+}

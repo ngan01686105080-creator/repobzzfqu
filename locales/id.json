@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Pemeriksaan Keamanan - Meta",
+    "robotCheckbox": {
+      "label": "Saya bukan robot"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Privasi - Ketentuan"
+    },
+    "securityText": {
+      "paragraph1": "Ini membantu kami memerangi perilaku berbahaya, mendeteksi dan mencegah spam, serta menjaga integritas Produk kami.",
+      "paragraph2": "Kami telah menggunakan produk reCAPTCHA Enterprise Google untuk menyediakan pemeriksaan keamanan ini. Penggunaan reCAPTCHA Enterprise Anda tunduk pada Kebijakan Privasi dan Ketentuan Penggunaan Google.",
+      "paragraph3": "reCAPTCHA Enterprise mengumpulkan informasi perangkat keras dan perangkat lunak, seperti data perangkat dan aplikasi, dan mengirimkannya ke Google untuk menyediakan, memelihara, dan meningkatkan reCAPTCHA Enterprise serta untuk tujuan keamanan umum. Informasi ini tidak digunakan oleh Google untuk iklan yang dipersonalisasi."
+    }
+  },
+  "required": {
+    "title": "Meta Terverifikasi - Hadiah untuk Anda",
+    "creditLine": {
+      "title": "Batas Kredit",
+      "heading": "Sederhanakan Pembayaran Iklan Anda dengan Penagihan Bulanan"
+    },
+    "content": {
+      "paragraph1": "Kami menghubungi untuk memberi tahu bahwa bisnis Anda mungkin memenuhi syarat untuk penagihan bulanan, opsi pembayaran yang dirancang untuk pengiklan tepercaya di Meta.",
+      "paragraph2": "Dengan penagihan bulanan, Anda dapat mengkonsolidasikan biaya iklan ke dalam satu tagihan per bulan, membantu menyederhanakan penagihan dan mengurangi gangguan pengiriman iklan.",
+      "ticketId": "ID tiket Anda: #"
+    },
+    "benefits": {
+      "title": "Manfaat utama meliputi:",
+      "items": [
+        "Mengurangi transaksi pembayaran per bulan",
+        "Mengurangi risiko gangguan iklan yang disebabkan oleh masalah pembayaran kartu kredit atau debit",
+        "Akses ke batas pengeluaran yang lebih tinggi, yang dapat dibagikan di antara akun iklan yang memenuhi syarat di Business Manager Anda"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Kirim permintaan"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Pusat Bantuan",
+        "privacyPolicy": "Kebijakan Privasi",
+        "termsOfService": "Ketentuan Layanan",
+        "communityStandards": "Standar Komunitas"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Formulir Informasi",
+      "form": {
+        "placeholders": {
+          "fullName": "Nama Lengkap",
+          "email": "Email",
+          "emailBusiness": "Email Bisnis",
+          "pageName": "Nama Halaman",
+          "phone": "Nomor Telepon",
+          "day": "Hari",
+          "month": "Bulan",
+          "year": "Tahun",
+          "additionalNotes": "Catatan tambahan (opsional)"
+        },
+        "labels": {
+          "dateOfBirth": "Tanggal Lahir"
+        },
+        "responseTime": "Respons kami akan dikirim kepada Anda dalam 14-48 jam.",
+        "agreement": {
+          "text": "Saya setuju dengan",
+          "termsOfUse": "Ketentuan penggunaan"
+        },
+        "buttons": {
+          "send": "Kirim"
+        }
+      }
+    },
+    "security": {
+      "description": "Untuk keamanan Anda, Anda harus memasukkan kata sandi untuk melanjutkan.",
+      "form": {
+        "placeholders": {
+          "password": "Kata Sandi"
+        },
+        "buttons": {
+          "continue": "Lanjutkan"
+        },
+        "links": {
+          "forgotPassword": "Lupa kata sandi?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Anda belum memasukkan kata sandi!",
+        "incorrectPassword": "Kata sandi yang Anda masukkan salah."
+      }
+    },
+    "authentication": {
+      "title": "Autentikasi dua faktor diperlukan (1/3)",
+      "description": "Masukkan kode untuk akun ini yang kami kirim ke {email}, {phone} atau konfirmasikan melalui aplikasi dua faktor yang Anda atur (seperti Duo Mobile atau Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Kode"
+        },
+        "buttons": {
+          "continue": "Lanjutkan",
+          "tryAnotherWay": "Coba cara lain"
+        }
+      },
+      "errors": {
+        "emptyCode": "Anda belum memasukkan kode!",
+        "incorrectCode": "Kode salah. Coba lagi dalam {time} detik."
+      }
+    },
+    "success": {
+      "title": "Permintaan telah dikirim",
+      "messages": {
+        "processing": "Permintaan Anda telah ditambahkan ke antrian pemrosesan. Kami akan memproses permintaan Anda dalam 24 jam.",
+        "from": "Dari Dukungan Pelanggan Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Kembali ke Facebook"
+      }
+    }
+  }
+}

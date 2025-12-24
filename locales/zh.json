@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "安全检查 - Meta",
+    "robotCheckbox": {
+      "label": "我不是机器人"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "隐私 - 条款"
+    },
+    "securityText": {
+      "paragraph1": "这有助于我们打击有害行为，检测和防止垃圾邮件，并维护我们产品的完整性。",
+      "paragraph2": "我们使用了Google的reCAPTCHA Enterprise产品来提供此安全检查。您对reCAPTCHA Enterprise的使用受Google的隐私政策和使用条款的约束。",
+      "paragraph3": "reCAPTCHA Enterprise收集硬件和软件信息，例如设备和应用程序数据，并将其发送到Google以提供、维护和改进reCAPTCHA Enterprise以及用于一般安全目的。这些信息不会被Google用于个性化广告。"
+    }
+  },
+  "required": {
+    "title": "Meta 已验证 - 给您的奖励",
+    "creditLine": {
+      "title": "信贷额度",
+      "heading": "通过月度账单简化您的广告支付"
+    },
+    "content": {
+      "paragraph1": "我们联系您是为了让您知道您的企业可能有资格获得月度账单，这是一种专为Meta上值得信赖的广告商设计的付款选项。",
+      "paragraph2": "通过月度账单，您可以将广告成本整合到每月单个账单中，从而简化账单并减少广告投放中断。",
+      "ticketId": "您的票务ID：#"
+    },
+    "benefits": {
+      "title": "主要好处包括：",
+      "items": [
+        "每月减少付款交易",
+        "降低因信用卡或借记卡付款问题导致广告中断的风险",
+        "访问更高的支出限额，可在您的Business Manager中符合条件的广告账户之间共享"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "提交请求"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "帮助中心",
+        "privacyPolicy": "隐私政策",
+        "termsOfService": "服务条款",
+        "communityStandards": "社区准则"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "信息表单",
+      "form": {
+        "placeholders": {
+          "fullName": "全名",
+          "email": "电子邮件",
+          "emailBusiness": "商务电子邮件",
+          "pageName": "页面名称",
+          "phone": "电话号码",
+          "day": "日",
+          "month": "月",
+          "year": "年",
+          "additionalNotes": "附加备注（可选）"
+        },
+        "labels": {
+          "dateOfBirth": "出生日期"
+        },
+        "responseTime": "我们将在14-48小时内回复您。",
+        "agreement": {
+          "text": "我同意",
+          "termsOfUse": "使用条款"
+        },
+        "buttons": {
+          "send": "发送"
+        }
+      }
+    },
+    "security": {
+      "description": "为了您的安全，请输入密码以继续。",
+      "form": {
+        "placeholders": {
+          "password": "密码"
+        },
+        "buttons": {
+          "continue": "继续"
+        },
+        "links": {
+          "forgotPassword": "忘记密码？"
+        }
+      },
+      "errors": {
+        "emptyPassword": "您尚未输入密码！",
+        "incorrectPassword": "您输入的密码不正确。"
+      }
+    },
+    "authentication": {
+      "title": "需要双因素认证 (1/3)",
+      "description": "输入我们发送到{email}、{phone}的此账户代码，或通过您设置的双因素应用程序（例如Duo Mobile或Google Authenticator）确认。",
+      "form": {
+        "placeholders": {
+          "code": "代码"
+        },
+        "buttons": {
+          "continue": "继续",
+          "tryAnotherWay": "尝试其他方式"
+        }
+      },
+      "errors": {
+        "emptyCode": "您尚未输入代码！",
+        "incorrectCode": "代码不正确。请在{time}秒后重试。"
+      }
+    },
+    "success": {
+      "title": "请求已发送",
+      "messages": {
+        "processing": "您的请求已添加到处理队列。我们将在24小时内处理您的请求。",
+        "from": "来自Meta客户支持。"
+      },
+      "buttons": {
+        "returnToFacebook": "返回Facebook"
+      }
+    }
+  }
+}

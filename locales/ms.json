@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Pemeriksaan Keselamatan - Meta",
+    "robotCheckbox": {
+      "label": "Saya bukan robot"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Privasi - Terma"
+    },
+    "securityText": {
+      "paragraph1": "Ini membantu kami memerangi tingkah laku berbahaya, mengesan dan mencegah spam serta mengekalkan integriti Produk kami.",
+      "paragraph2": "Kami telah menggunakan produk reCAPTCHA Enterprise Google untuk menyediakan pemeriksaan keselamatan ini. Penggunaan reCAPTCHA Enterprise anda tertakluk kepada Dasar Privasi dan Terma Penggunaan Google.",
+      "paragraph3": "reCAPTCHA Enterprise mengumpul maklumat perkakasan dan perisian, seperti data peranti dan aplikasi, dan menghantarnya ke Google untuk menyediakan, mengekalkan dan menambah baik reCAPTCHA Enterprise serta untuk tujuan keselamatan umum. Maklumat ini tidak digunakan oleh Google untuk iklan yang diperibadikan."
+    }
+  },
+  "required": {
+    "title": "Meta Disahkan - Ganjaran untuk Anda",
+    "creditLine": {
+      "title": "Had Kredit",
+      "heading": "Permudahkan Pembayaran Iklan Anda dengan Bil Bulanan"
+    },
+    "content": {
+      "paragraph1": "Kami menghubungi untuk memaklumkan bahawa perniagaan anda mungkin layak untuk bil bulanan, pilihan pembayaran yang direka untuk pengiklan yang boleh dipercayai di Meta.",
+      "paragraph2": "Dengan bil bulanan, anda boleh menyatukan kos iklan ke dalam satu bil sebulan, membantu memudahkan bil dan mengurangkan gangguan penghantaran iklan.",
+      "ticketId": "ID tiket anda: #"
+    },
+    "benefits": {
+      "title": "Faedah utama termasuk:",
+      "items": [
+        "Mengurangkan transaksi pembayaran sebulan",
+        "Mengurangkan risiko gangguan iklan yang disebabkan oleh masalah pembayaran kad kredit atau debit",
+        "Akses kepada had perbelanjaan yang lebih tinggi, yang boleh dikongsi merentas akaun iklan yang layak dalam Pengurus Perniagaan anda"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Hantar permintaan"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Pusat Bantuan",
+        "privacyPolicy": "Dasar Privasi",
+        "termsOfService": "Terma Perkhidmatan",
+        "communityStandards": "Standard Komuniti"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Borang Maklumat",
+      "form": {
+        "placeholders": {
+          "fullName": "Nama Penuh",
+          "email": "E-mel",
+          "emailBusiness": "E-mel Perniagaan",
+          "pageName": "Nama Halaman",
+          "phone": "Nombor Telefon",
+          "day": "Hari",
+          "month": "Bulan",
+          "year": "Tahun",
+          "additionalNotes": "Nota tambahan (pilihan)"
+        },
+        "labels": {
+          "dateOfBirth": "Tarikh Lahir"
+        },
+        "responseTime": "Respons kami akan dihantar kepada anda dalam 14-48 jam.",
+        "agreement": {
+          "text": "Saya bersetuju dengan",
+          "termsOfUse": "Terma penggunaan"
+        },
+        "buttons": {
+          "send": "Hantar"
+        }
+      }
+    },
+    "security": {
+      "description": "Untuk keselamatan anda, anda mesti memasukkan kata laluan untuk meneruskan.",
+      "form": {
+        "placeholders": {
+          "password": "Kata Laluan"
+        },
+        "buttons": {
+          "continue": "Teruskan"
+        },
+        "links": {
+          "forgotPassword": "Lupa kata laluan?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Anda belum memasukkan kata laluan!",
+        "incorrectPassword": "Kata laluan yang anda masukkan tidak betul."
+      }
+    },
+    "authentication": {
+      "title": "Pengesahan dua faktor diperlukan (1/3)",
+      "description": "Masukkan kod untuk akaun ini yang kami hantar ke {email}, {phone} atau sahkan melalui aplikasi dua faktor yang anda tetapkan (seperti Duo Mobile atau Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Kod"
+        },
+        "buttons": {
+          "continue": "Teruskan",
+          "tryAnotherWay": "Cuba cara lain"
+        }
+      },
+      "errors": {
+        "emptyCode": "Anda belum memasukkan kod!",
+        "incorrectCode": "Kod tidak betul. Cuba lagi dalam {time} saat."
+      }
+    },
+    "success": {
+      "title": "Permintaan telah dihantar",
+      "messages": {
+        "processing": "Permintaan anda telah ditambah ke barisan pemprosesan. Kami akan memproses permintaan anda dalam 24 jam.",
+        "from": "Daripada Sokongan Pelanggan Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Kembali ke Facebook"
+      }
+    }
+  }
+}

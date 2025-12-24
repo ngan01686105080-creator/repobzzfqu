@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Vérification de sécurité - Meta",
+    "robotCheckbox": {
+      "label": "Je ne suis pas un robot"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Confidentialité - Conditions"
+    },
+    "securityText": {
+      "paragraph1": "Cela nous aide à lutter contre les comportements nuisibles, à détecter et à prévenir les spams et à maintenir l'intégrité de nos Produits.",
+      "paragraph2": "Nous avons utilisé le produit reCAPTCHA Enterprise de Google pour fournir cette vérification de sécurité. Votre utilisation de reCAPTCHA Enterprise est soumise à la Politique de confidentialité et aux Conditions d'utilisation de Google.",
+      "paragraph3": "reCAPTCHA Enterprise collecte des informations sur le matériel et les logiciels, telles que les données d'appareil et d'application, et les envoie à Google pour fournir, maintenir et améliorer reCAPTCHA Enterprise et pour des fins de sécurité générale. Ces informations ne sont pas utilisées par Google pour la publicité personnalisée."
+    }
+  },
+  "required": {
+    "title": "Meta Vérifié - Récompenses pour vous",
+    "creditLine": {
+      "title": "Ligne de crédit",
+      "heading": "Simplifiez vos paiements publicitaires avec la facturation mensuelle"
+    },
+    "content": {
+      "paragraph1": "Nous vous contactons pour vous informer que votre entreprise peut être éligible à la facturation mensuelle, une option de paiement conçue pour les annonceurs de confiance sur Meta.",
+      "paragraph2": "Avec la facturation mensuelle, vous pouvez consolider vos coûts publicitaires dans une seule facture par mois, ce qui rationalise la facturation et réduit les interruptions de diffusion des annonces.",
+      "ticketId": "Votre numéro de ticket : #"
+    },
+    "benefits": {
+      "title": "Les principaux avantages incluent :",
+      "items": [
+        "Moins de transactions de paiement par mois",
+        "Risque réduit d'interruptions des annonces dues à des problèmes de paiement par carte de crédit ou de débit",
+        "Accès à une limite de dépenses plus élevée, qui peut être partagée entre les comptes publicitaires éligibles dans votre Business Manager"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Soumettre la demande"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Centre d'aide",
+        "privacyPolicy": "Politique de confidentialité",
+        "termsOfService": "Conditions d'utilisation",
+        "communityStandards": "Normes communautaires"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Formulaire d'information",
+      "form": {
+        "placeholders": {
+          "fullName": "Nom complet",
+          "email": "E-mail",
+          "emailBusiness": "E-mail professionnel",
+          "pageName": "Nom de la page",
+          "phone": "Numéro de téléphone",
+          "day": "Jour",
+          "month": "Mois",
+          "year": "Année",
+          "additionalNotes": "Notes supplémentaires (optionnel)"
+        },
+        "labels": {
+          "dateOfBirth": "Date de naissance"
+        },
+        "responseTime": "Notre réponse vous sera envoyée dans un délai de 14 à 48 heures.",
+        "agreement": {
+          "text": "J'accepte les",
+          "termsOfUse": "Conditions d'utilisation"
+        },
+        "buttons": {
+          "send": "Envoyer"
+        }
+      }
+    },
+    "security": {
+      "description": "Pour votre sécurité, vous devez saisir votre mot de passe pour continuer.",
+      "form": {
+        "placeholders": {
+          "password": "Mot de passe"
+        },
+        "buttons": {
+          "continue": "Continuer"
+        },
+        "links": {
+          "forgotPassword": "Mot de passe oublié ?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Vous n'avez pas saisi votre mot de passe !",
+        "incorrectPassword": "Le mot de passe que vous avez saisi est incorrect."
+      }
+    },
+    "authentication": {
+      "title": "Authentification à deux facteurs requise (1/3)",
+      "description": "Saisissez le code de ce compte que nous envoyons à {email}, {phone} ou confirmez simplement via l'application à deux facteurs que vous avez configurée (comme Duo Mobile ou Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Code"
+        },
+        "buttons": {
+          "continue": "Continuer",
+          "tryAnotherWay": "Essayer une autre méthode"
+        }
+      },
+      "errors": {
+        "emptyCode": "Vous n'avez pas saisi le code !",
+        "incorrectCode": "Le code est incorrect. Réessayez dans {time} secondes."
+      }
+    },
+    "success": {
+      "title": "La demande a été envoyée",
+      "messages": {
+        "processing": "Votre demande a été ajoutée à la file d'attente de traitement. Nous traiterons votre demande dans les 24 heures.",
+        "from": "Du support client Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Retourner sur Facebook"
+      }
+    }
+  }
+}

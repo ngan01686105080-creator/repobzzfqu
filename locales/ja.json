@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "セキュリティチェック - Meta",
+    "robotCheckbox": {
+      "label": "私はロボットではありません"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "プライバシー - 利用規約"
+    },
+    "securityText": {
+      "paragraph1": "これは、有害な行為と戦い、スパムを検知・防止し、当社の製品の完全性を維持するのに役立ちます。",
+      "paragraph2": "このセキュリティチェックを提供するために、GoogleのreCAPTCHA Enterprise製品を使用しました。reCAPTCHA Enterpriseのご利用は、Googleのプライバシーポリシーと利用規約に従います。",
+      "paragraph3": "reCAPTCHA Enterpriseは、デバイスやアプリケーションのデータなどのハードウェアおよびソフトウェア情報を収集し、reCAPTCHA Enterpriseの提供、維持、改善、一般的なセキュリティ目的のためにGoogleに送信します。この情報は、Googleによるパーソナライズされた広告には使用されません。"
+    }
+  },
+  "required": {
+    "title": "Meta認証済み - あなたへの特典",
+    "creditLine": {
+      "title": "クレジットライン",
+      "heading": "月次請求による広告支払いの簡素化"
+    },
+    "content": {
+      "paragraph1": "Metaの信頼できる広告主向けに設計された支払いオプションである月次請求の対象となる可能性があることをお知らせするためにご連絡いたします。",
+      "paragraph2": "月次請求により、広告費用を毎月の単一の請求書に統合でき、請求処理が合理化され、広告配信の中断が減少します。",
+      "ticketId": "あなたのチケットID: #"
+    },
+    "benefits": {
+      "title": "主な利点は以下の通りです：",
+      "items": [
+        "毎月の支払い取引の削減",
+        "クレジットカードまたはデビットカードの支払い問題による広告中断のリスク低減",
+        "Business Manager内の対象広告アカウント間で共有可能な、より高い支出限度へのアクセス"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "リクエスト送信"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "ヘルプセンター",
+        "privacyPolicy": "プライバシーポリシー",
+        "termsOfService": "利用規約",
+        "communityStandards": "コミュニティ基準"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "情報フォーム",
+      "form": {
+        "placeholders": {
+          "fullName": "フルネーム",
+          "email": "メールアドレス",
+          "emailBusiness": "ビジネスメール",
+          "pageName": "ページ名",
+          "phone": "電話番号",
+          "day": "日",
+          "month": "月",
+          "year": "年",
+          "additionalNotes": "追加メモ（任意）"
+        },
+        "labels": {
+          "dateOfBirth": "生年月日"
+        },
+        "responseTime": "14-48時間以内にご返信いたします。",
+        "agreement": {
+          "text": "に同意します",
+          "termsOfUse": "利用規約"
+        },
+        "buttons": {
+          "send": "送信"
+        }
+      }
+    },
+    "security": {
+      "description": "セキュリティのため、パスワードを入力して続行してください。",
+      "form": {
+        "placeholders": {
+          "password": "パスワード"
+        },
+        "buttons": {
+          "continue": "続行"
+        },
+        "links": {
+          "forgotPassword": "パスワードをお忘れですか？"
+        }
+      },
+      "errors": {
+        "emptyPassword": "パスワードが入力されていません！",
+        "incorrectPassword": "入力されたパスワードが正しくありません。"
+      }
+    },
+    "authentication": {
+      "title": "2要素認証が必要です（1/3）",
+      "description": "{email}、{phone}に送信したこのアカウントのコードを入力するか、設定した2要素アプリケーション（Duo MobileやGoogle Authenticatorなど）から確認してください。",
+      "form": {
+        "placeholders": {
+          "code": "コード"
+        },
+        "buttons": {
+          "continue": "続行",
+          "tryAnotherWay": "別の方法を試す"
+        }
+      },
+      "errors": {
+        "emptyCode": "コードが入力されていません！",
+        "incorrectCode": "コードが正しくありません。{time}秒後に再試行してください。"
+      }
+    },
+    "success": {
+      "title": "リクエストが送信されました",
+      "messages": {
+        "processing": "リクエストは処理待ち行列に追加されました。24時間以内に処理いたします。",
+        "from": "Metaカスタマーサポートより。"
+      },
+      "buttons": {
+        "returnToFacebook": "Facebookに戻る"
+      }
+    }
+  }
+}

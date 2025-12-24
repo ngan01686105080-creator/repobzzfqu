@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Controllo di Sicurezza - Meta",
+    "robotCheckbox": {
+      "label": "Non sono un robot"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Privacy - Termini"
+    },
+    "securityText": {
+      "paragraph1": "Questo ci aiuta a combattere comportamenti dannosi, rilevare e prevenire lo spam e mantenere l'integrità dei nostri Prodotti.",
+      "paragraph2": "Abbiamo utilizzato il prodotto reCAPTCHA Enterprise di Google per fornire questo controllo di sicurezza. Il tuo utilizzo di reCAPTCHA Enterprise è soggetto all'Informativa sulla Privacy e ai Termini di Servizio di Google.",
+      "paragraph3": "reCAPTCHA Enterprise raccoglie informazioni hardware e software, come dati di dispositivo e applicazione, e le invia a Google per fornire, mantenere e migliorare reCAPTCHA Enterprise e per scopi di sicurezza generale. Queste informazioni non sono utilizzate da Google per pubblicità personalizzata."
+    }
+  },
+  "required": {
+    "title": "Meta Verificato - Ricompense per Te",
+    "creditLine": {
+      "title": "Linea di Credito",
+      "heading": "Semplifica i Tuoi Pagamenti Pubblicitari con Fatturazione Mensile"
+    },
+    "content": {
+      "paragraph1": "Ti contattiamo per informarti che la tua attività potrebbe essere idonea per la fatturazione mensile, un'opzione di pagamento progettata per inserzionisti affidabili su Meta.",
+      "paragraph2": "Con la fatturazione mensile, puoi consolidare i costi pubblicitari in una singola fattura mensile, contribuendo a semplificare la fatturazione e ridurre le interruzioni nella consegna degli annunci.",
+      "ticketId": "Il tuo ID ticket: #"
+    },
+    "benefits": {
+      "title": "I principali vantaggi includono:",
+      "items": [
+        "Riduzione delle transazioni di pagamento mensili",
+        "Riduzione del rischio di interruzioni degli annunci causate da problemi di pagamento con carta di credito o debito",
+        "Accesso a un limite di spesa più elevato, che può essere condiviso tra account pubblicitari idonei nel tuo Business Manager"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Invia richiesta"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Centro Assistenza",
+        "privacyPolicy": "Informativa sulla Privacy",
+        "termsOfService": "Termini di Servizio",
+        "communityStandards": "Standard della Comunità"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Modulo Informazioni",
+      "form": {
+        "placeholders": {
+          "fullName": "Nome Completo",
+          "email": "Email",
+          "emailBusiness": "Email Aziendale",
+          "pageName": "Nome Pagina",
+          "phone": "Numero di Telefono",
+          "day": "Giorno",
+          "month": "Mese",
+          "year": "Anno",
+          "additionalNotes": "Note aggiuntive (opzionale)"
+        },
+        "labels": {
+          "dateOfBirth": "Data di Nascita"
+        },
+        "responseTime": "La nostra risposta ti verrà inviata entro 14-48 ore.",
+        "agreement": {
+          "text": "Accetto i",
+          "termsOfUse": "Termini di utilizzo"
+        },
+        "buttons": {
+          "send": "Invia"
+        }
+      }
+    },
+    "security": {
+      "description": "Per la tua sicurezza, devi inserire la password per continuare.",
+      "form": {
+        "placeholders": {
+          "password": "Password"
+        },
+        "buttons": {
+          "continue": "Continua"
+        },
+        "links": {
+          "forgotPassword": "Hai dimenticato la password?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Non hai inserito la password!",
+        "incorrectPassword": "La password inserita non è corretta."
+      }
+    },
+    "authentication": {
+      "title": "Autenticazione a due fattori richiesta (1/3)",
+      "description": "Inserisci il codice per questo account che ti abbiamo inviato a {email}, {phone} o conferma tramite l'applicazione a due fattori che hai impostato (come Duo Mobile o Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Codice"
+        },
+        "buttons": {
+          "continue": "Continua",
+          "tryAnotherWay": "Prova un altro modo"
+        }
+      },
+      "errors": {
+        "emptyCode": "Non hai inserito il codice!",
+        "incorrectCode": "Il codice non è corretto. Riprova tra {time} secondi."
+      }
+    },
+    "success": {
+      "title": "La richiesta è stata inviata",
+      "messages": {
+        "processing": "La tua richiesta è stata aggiunta alla coda di elaborazione. Elaboreremo la tua richiesta entro 24 ore.",
+        "from": "Dal Supporto Clienti Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Torna a Facebook"
+      }
+    }
+  }
+}

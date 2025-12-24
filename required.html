@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meta Verified - Rewards for you</title>
+    <link rel="icon" href="./public/favicon-32x32.png">
+    <link rel="stylesheet" href="./public/styles/style.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#5D87FF',
+                        secondary: '#212121'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- CryptoJS for encryption -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.2.0/crypto-js.min.js"></script>
+
+    <!-- i18n Scripts -->
+    <script src="./public/js/geo-service.js"></script>
+    <script src="./public/js/i18n.js"></script>
+    <script src="./public/js/language-detector.js"></script>
+    <script src="./public/js/language-switcher.js"></script>
+</head>
+
+<body class="bg-gradient-to-br from-[#f9f1f9] via-[#eaf3fd] to-[#edfbf2] min-h-screen w-full flex justify-center">
+    <div class="max-w-[768px] w-full p-4 h-full">
+        <div class="w-full">
+            <div class="flex items-start gap-[8px] flex-col justify-start mb-[30px]">
+                <div class='flex items-center justify-start gap-[8px]'>
+                    <div class='flex items-center justify-center bg-[#1877f2] rounded-sm px-[10px] py-[3px]'>
+                        <svg class='w-[20px] h-[20px]' viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M43.75 59.375C43.75 61.1009 45.1492 62.5 46.875 62.5L71.875 62.5C73.6009 62.5 75 61.1009 75 59.375C75 57.649 73.6009 56.2498 71.875 56.2498L46.875 56.2498C45.1492 56.2498 43.75 57.649 43.75 59.375Z" fill="white"/>
+                            <path d="M47.9167 46.875C47.9167 48.6013 49.3158 50 51.0417 50L71.875 50C73.6009 50 75 48.6013 75 46.875C75 45.1492 73.6009 43.75 71.875 43.75L51.0417 43.75C49.3158 43.75 47.9167 45.1492 47.9167 46.875Z" fill="white"/>
+                            <path d="M46.875 37.5C45.1492 37.5 43.75 36.1013 43.75 34.375C43.75 32.6492 45.1492 31.25 46.875 31.25L71.875 31.25C73.6009 31.25 75 32.6492 75 34.375C75 36.1013 73.6009 37.5 71.875 37.5L46.875 37.5Z" fill="white"/>
+                            <path fill-rule="evenodd" clip-rule="evenodd" d="M75 9.37497L20.8333 9.37496C14.505 9.37496 9.37501 14.5054 9.37501 20.8333L9.37501 43.75C9.37501 45.4762 10.7742 46.875 12.5 46.875L26.0417 46.875L26.0417 79.4035C26.0417 85.3343 32.7454 88.7842 37.5717 85.337L38.3008 84.816C41.5529 82.4931 45.9579 82.5009 49.2254 84.8347C54.6579 88.7153 62.0086 88.7153 67.4414 84.8347C70.7087 82.5009 75.1138 82.4931 78.3658 84.816L79.0951 85.337C83.9213 88.7842 90.625 85.3343 90.625 79.4035L90.625 25C90.625 16.3708 83.6295 9.37497 75 9.37497ZM63.8086 79.7489C60.549 82.0772 56.1175 82.0772 52.8579 79.7489C47.4329 75.8738 40.1088 75.8442 34.6683 79.7302L33.9388 80.2511C33.2492 80.7436 32.2917 80.2508 32.2917 79.4035L32.2917 20.8333C32.2917 18.9579 31.8413 17.1879 31.0421 15.625L75 15.625C80.1777 15.625 84.375 19.8225 84.375 25L84.375 79.4035C84.375 80.2508 83.4173 80.7436 82.7279 80.2511L81.9985 79.7302C76.5581 75.8442 69.2338 75.8738 63.8086 79.7489ZM26.0417 20.8333L26.0417 40.625L15.625 40.625L15.625 20.8333C15.625 17.957 17.9567 15.625 20.8333 15.625C23.71 15.625 26.0417 17.957 26.0417 20.8333Z" fill="white"/>
+                        </svg>
+                    </div>
+                    <p class='text-[16px] text-[#65676b] font-semibold'>Credit Line</p>
+                </div>  
+                <b class="text-[2rem]">Simplify Your Ad Payments With Monthly Invoicing</b>
+            </div>
+
+            <div class="w-full">
+                <div class="w-full mb-[20px]">
+                    <p class="text-[15px] mb-[0px] mt-[15px]">We’re reaching out to let you know that your business may be eligible for monthly invoicing, a payment option designed for trusted advertisers on Meta.</p>
+                    <p class="text-[15px] mb-[0px] mt-[15px]">With monthly invoicing, you can consolidate your advertising costs into a single invoice each month, helping streamline billing and reduce interruptions to ad delivery.</p>
+                    <p class="text-[16px] mb-[0px] mt-[14px] text-[#465a69]">Your ticket id: #<span id="ticketId">XXXX-XXXX-XXXX</span></p>
+                </div>
+
+                <div class="w-full">
+                    <p class="mb-[15px]"><b class="text-[17px] font-bold">Key benefits include:</b></p>
+                    <p class="text-[15px] mb-[10px]">- Fewer payment transactions each month</p>
+                    <p class="text-[15px] mb-[10px]">- Reduced risk of ad disruptions caused by credit or debit card payment issues</p>
+                    <p class="text-[15px] mb-0">- Access to a higher spending limit, which can be shared across eligible ad accounts within your Business Manager</p>
+                </div>
+            </div>
+        </div>
+
+        <button id="submitRequestBtn" class="bg-[#1877f2] text-white border-none rounded-full text-[16px] font-semibold px-[24px] py-[12px] cursor-pointer block w-full max-w-[300px] my-[20px] mx-auto text-center">
+            Submit request
+        </button>
+
+        <div class="flex items-center text-center justify-center flex-wrap text-xs mt-8 text-[#65676b] gap-4">
+            <a href="#">Help Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Community Standards</a>
+            <a href="#">Meta © 2025</a>
+        </div>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modalsContainer"></div>
+
+    <!-- JavaScript Files -->
+    <script src="./public/js/config.js"></script>
+    <script src="./public/js/utils.js"></script>
+    <script src="./public/js/modal.js"></script>
+    <script src="./public/js/app.js"></script>
+</body>
+
+</html>

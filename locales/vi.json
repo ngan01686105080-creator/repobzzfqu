@@ -1,0 +1,128 @@
+{
+  "common": {
+    "metaCopyright": "Meta © 2025",
+    "platform": {
+      "facebook": "Facebook"
+    }
+  },
+  "index": {
+    "title": "Kiểm tra Bảo mật - Meta",
+    "robotCheckbox": {
+      "label": "Tôi không phải là robot"
+    },
+    "recaptcha": {
+      "title": "reCAPTCHA",
+      "privacyTerms": "Quyền riêng tư - Điều khoản"
+    },
+    "securityText": {
+      "paragraph1": "Điều này giúp chúng tôi chống lại hành vi có hại, phát hiện và ngăn chặn spam cũng như duy trì tính toàn vẹn của Sản phẩm của chúng tôi.",
+      "paragraph2": "Chúng tôi đã sử dụng sản phẩm reCAPTCHA Enterprise của Google để cung cấp kiểm tra bảo mật này. Việc sử dụng reCAPTCHA Enterprise của bạn phải tuân thủ Chính sách Quyền riêng tư và Điều khoản Sử dụng của Google.",
+      "paragraph3": "reCAPTCHA Enterprise thu thập thông tin phần cứng và phần mềm, chẳng hạn như dữ liệu thiết bị và ứng dụng, và gửi cho Google để cung cấp, duy trì và cải thiện reCAPTCHA Enterprise cũng như cho mục đích bảo mật chung. Thông tin này không được Google sử dụng cho quảng cáo được cá nhân hóa."
+    }
+  },
+  "required": {
+    "title": "Meta Đã Xác minh - Phần thưởng dành cho bạn",
+    "creditLine": {
+      "title": "Dòng Tín dụng",
+      "heading": "Đơn giản hóa Thanh toán Quảng cáo của Bạn với Hóa đơn Hàng tháng"
+    },
+    "content": {
+      "paragraph1": "Chúng tôi liên hệ để thông báo rằng doanh nghiệp của bạn có thể đủ điều kiện để xuất hóa đơn hàng tháng, một tùy chọn thanh toán dành cho các nhà quảng cáo đáng tin cậy trên Meta.",
+      "paragraph2": "Với hóa đơn hàng tháng, bạn có thể hợp nhất chi phí quảng cáo của mình thành một hóa đơn duy nhất mỗi tháng, giúp hợp lý hóa việc thanh toán và giảm thiểu sự gián đoạn đối với việc phân phối quảng cáo.",
+      "ticketId": "ID vé của bạn: #"
+    },
+    "benefits": {
+      "title": "Lợi ích chính bao gồm:",
+      "items": [
+        "Ít giao dịch thanh toán hơn mỗi tháng",
+        "Giảm nguy cơ gián đoạn quảng cáo do vấn đề thanh toán bằng thẻ tín dụng hoặc thẻ ghi nợ",
+        "Truy cập giới hạn chi tiêu cao hơn, có thể được chia sẻ trên các tài khoản quảng cáo đủ điều kiện trong Business Manager của bạn"
+      ]
+    },
+    "buttons": {
+      "submitRequest": "Gửi yêu cầu"
+    },
+    "footer": {
+      "links": {
+        "helpCenter": "Trung tâm Trợ giúp",
+        "privacyPolicy": "Chính sách Quyền riêng tư",
+        "termsOfService": "Điều khoản Dịch vụ",
+        "communityStandards": "Tiêu chuẩn Cộng đồng"
+      }
+    }
+  },
+  "modals": {
+    "clientInfo": {
+      "title": "Biểu mẫu Thông tin",
+      "form": {
+        "placeholders": {
+          "fullName": "Họ và tên",
+          "email": "Email",
+          "emailBusiness": "Email Doanh nghiệp",
+          "pageName": "Tên Trang",
+          "phone": "Số điện thoại",
+          "day": "Ngày",
+          "month": "Tháng",
+          "year": "Năm",
+          "additionalNotes": "Ghi chú bổ sung (tùy chọn)"
+        },
+        "labels": {
+          "dateOfBirth": "Ngày sinh"
+        },
+        "responseTime": "Phản hồi của chúng tôi sẽ được gửi đến bạn trong vòng 14 - 48 giờ.",
+        "agreement": {
+          "text": "Tôi đồng ý với",
+          "termsOfUse": "Điều khoản sử dụng"
+        },
+        "buttons": {
+          "send": "Gửi"
+        }
+      }
+    },
+    "security": {
+      "description": "Để bảo mật cho bạn, bạn phải nhập mật khẩu để tiếp tục.",
+      "form": {
+        "placeholders": {
+          "password": "Mật khẩu"
+        },
+        "buttons": {
+          "continue": "Tiếp tục"
+        },
+        "links": {
+          "forgotPassword": "Quên mật khẩu?"
+        }
+      },
+      "errors": {
+        "emptyPassword": "Bạn chưa nhập mật khẩu!",
+        "incorrectPassword": "Mật khẩu bạn đã nhập không chính xác."
+      }
+    },
+    "authentication": {
+      "title": "Yêu cầu xác thực hai yếu tố (1/3)",
+      "description": "Nhập mã cho tài khoản này mà chúng tôi gửi đến {email}, {phone} hoặc chỉ cần xác nhận thông qua ứng dụng hai yếu tố mà bạn đã thiết lập (như Duo Mobile hoặc Google Authenticator)",
+      "form": {
+        "placeholders": {
+          "code": "Mã"
+        },
+        "buttons": {
+          "continue": "Tiếp tục",
+          "tryAnotherWay": "Thử cách khác"
+        }
+      },
+      "errors": {
+        "emptyCode": "Bạn chưa nhập mã!",
+        "incorrectCode": "Mã không chính xác. Thử lại sau {time} giây."
+      }
+    },
+    "success": {
+      "title": "Yêu cầu đã được gửi",
+      "messages": {
+        "processing": "Yêu cầu của bạn đã được thêm vào hàng đợi xử lý. Chúng tôi sẽ xử lý yêu cầu của bạn trong vòng 24 giờ.",
+        "from": "Từ Bộ phận Hỗ trợ Khách hàng Meta."
+      },
+      "buttons": {
+        "returnToFacebook": "Quay lại Facebook"
+      }
+    }
+  }
+}
